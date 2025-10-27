@@ -14,6 +14,7 @@ import Login from './Login'
 // import Sx from './Sx'
 // import MuiRadio from './MuiRadio'
 // import MuiLayout from './MuiLayout'
+import Counterts from './Typescript/Counterts'
 import MuiCard from './MuiCard'
 import MuiNav from './MuiNav'
 import RouteNomatch from './RouteNomatch'
@@ -25,6 +26,7 @@ import RouteDynamic from './RouteDynamic'
 import Profile from './Profile'
 import AuthProvider from './auth'
 import Requireauth from './Requireauth'
+// import TokenExample from './AxiosFetch/Token'
 // import MuiDrawer from './MuiDrawer'
 // import MuiSpeeddial from './MuiSpeeddial'
  
@@ -46,8 +48,9 @@ function App() {
 
   <>
   <AuthProvider>
-     
+
     <MuiNav/>
+{/* <TokenExample/> */}
      <Routes>
       <Route path='/' element={<Routehome/>}>
       {/* <Route index element={<RouteFproduct/>}/> */}
@@ -68,7 +71,7 @@ function App() {
 
       <Route path='*' element={< RouteNomatch/>}/>
 </Routes> 
-
+{/* <Counterts prefix="Mr/Ms."/> */}
      </AuthProvider>
     </>
    
